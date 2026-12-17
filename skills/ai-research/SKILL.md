@@ -19,6 +19,8 @@ metadata:
 
 # AI Research
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng hỗ trợ **Người nghiên cứu** tìm kiếm, đánh giá độ tin cậy và tổng hợp tri thức từ nhiều nguồn thành báo cáo có cấu trúc, minh bạch nguồn trích dẫn và chỉ rõ khoảng trống nghiên cứu.
 
 ## Khi nào kích hoạt (When to Use)

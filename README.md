@@ -1,12 +1,13 @@
 # AI Research
 
-> **Tìm và tổng hợp thông tin theo chủ đề.** - Dành cho **Người nghiên cứu** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Data & Analytics, Education`
+> **EN:** Research and synthesize information by topic | **VI:** Tìm và tổng hợp thông tin theo chủ đề
+> **Target Users / Đối tượng:** Researchers / Người nghiên cứu | **Group:** Tiềm năng | **Categories:** `Popular, Data & Analytics, Education`
 
-Tìm và tổng hợp thông tin theo chủ đề.
+Research and synthesize information by topic. Tìm và tổng hợp thông tin theo chủ đề.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Người dùng cần **tìm và tổng hợp thông tin theo chủ đề** học thuật, thị trường, chính sách hoặc công nghệ.
 - Cần **xác định phạm vi câu hỏi nghiên cứu (Research Question Scoping)** trước khi đi sâu thu thập tài liệu.
@@ -14,7 +15,7 @@ Tìm và tổng hợp thông tin theo chủ đề.
 - Cần lập **ma trận tổng hợp (Synthesis Matrix)**, **bảng bằng chứng (Evidence Table)** hoặc phát hiện **khoảng trống tri thức (Knowledge Gaps)** để đề xuất hướng nghiên cứu tiếp theo.
 - Không kích hoạt cho các câu hỏi tra cứu định nghĩa đơn lẻ không cần tổng hợp hay kiểm chứng nguồn.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. **Định hình phạm vi câu hỏi (Research Question Scoping)**
 2. **Thu thập & Đối chiếu đa nguồn (Source Triangulation)**
@@ -22,30 +23,30 @@ Tìm và tổng hợp thông tin theo chủ đề.
 4. **Xây dựng Ma trận tổng hợp (Synthesis Matrix)**
 5. **Tổng hợp điều hành & Xác định Khoảng trống tri thức (Knowledge Gaps)**
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-research/SKILL.md](./skills/ai-research/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-research/references/templates.md](./skills/ai-research/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-research/SKILL.md](./skills/ai-research/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-research/references/templates.md](./skills/ai-research/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-research.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-research/` vào:
+### Antigravity (Plugin)
+Copy `ai-research/` into your plugins directory / Chép thư mục `ai-research/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-research\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-research/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-research/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-research/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
