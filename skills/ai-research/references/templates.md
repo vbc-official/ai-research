@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Research (AI-14)
+# Templates & Worked Example - AI Research
 
 ## Template 1: Khung Xác định Phạm vi & Ma trận Tổng hợp (Scoping & Synthesis Matrix)
 
@@ -6,10 +6,10 @@
 ### 1. Câu hỏi nghiên cứu (Research Scope)
 - **Core RQ**: [Câu hỏi nghiên cứu chính]
 - **Sub-RQs**:
-  1. [Câu hỏi phụ 1 — Thực trạng / Dữ liệu định lượng]
-  2. [Câu hỏi phụ 2 — Nguyên nhân / Cơ chế tác động]
-  3. [Câu hỏi phụ 3 — Giải pháp / Xu hướng triển khai]
-- **Tiêu chí lọc nguồn**: Giai đoạn [YYYY–YYYY], khu vực [Việt Nam / Toàn cầu], ưu tiên nguồn Hạng A–B.
+  1. [Câu hỏi phụ 1 - Thực trạng / Dữ liệu định lượng]
+  2. [Câu hỏi phụ 2 - Nguyên nhân / Cơ chế tác động]
+  3. [Câu hỏi phụ 3 - Giải pháp / Xu hướng triển khai]
+- **Tiêu chí lọc nguồn**: Giai đoạn [YYYY-YYYY], khu vực [Việt Nam / Toàn cầu], ưu tiên nguồn Hạng A-B.
 
 ### 2. Ma trận Tổng hợp theo Chủ đề (Synthesis Matrix)
 | Chủ đề con (Theme) | Điểm đồng thuận (Consensus) | Điểm khác biệt / Tranh luận | Mã nguồn |
@@ -50,11 +50,11 @@
 - **Ma trận tổng hợp rút gọn**:
   - *Tốc độ phát triển*: Đồng thuận tăng tốc độ viết code ban đầu `[S1, S2]`.
   - *Chất lượng & Bảo mật*: Tranh luận về chi phí sửa lỗi về sau; thiếu dữ liệu kiểm chứng dài hạn `[S2]`.
-- **Khoảng trống tri thức**: Thiếu số liệu định lượng dài hạn (12–24 tháng) về tỷ lệ nợ kỹ thuật (technical debt) tại các doanh nghiệp SME Việt Nam.
+- **Khoảng trống tri thức**: Thiếu số liệu định lượng dài hạn (12-24 tháng) về tỷ lệ nợ kỹ thuật (technical debt) tại các doanh nghiệp SME Việt Nam.
 - **Đề xuất hướng nghiên cứu tiếp theo**:
-  1. Khảo sát so sánh tỷ lệ lỗi production trước và sau khi áp dụng AI code review tại 20–30 đội kỹ thuật SME.
+  1. Khảo sát so sánh tỷ lệ lỗi production trước và sau khi áp dụng AI code review tại 20-30 đội kỹ thuật SME.
   2. Đo lường hiệu quả kết hợp giữa AI tạo sinh và quy trình kiểm thử tự động (CI/CD).
 
 ### Danh mục trích dẫn (References)
 - `[S1]` Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). *The Impact of AI on Developer Productivity: Evidence from GitHub Copilot*. Microsoft Research.
-- `[S2]` Stack Overflow. (2024). *2024 Stack Overflow Developer Survey — AI Section*.
+- `[S2]` Stack Overflow. (2024). *2024 Stack Overflow Developer Survey - AI Section*.
