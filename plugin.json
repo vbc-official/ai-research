@@ -1,0 +1,18 @@
+{
+  "name": "ai-research",
+  "displayName": "AI Research (AI-14) — Tìm và tổng hợp thông tin theo chủ đề",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-research",
+  "homepage": "https://github.com/vbc-official/ai-research",
+  "description": "Tìm và tổng hợp thông tin theo chủ đề. Dành cho Người nghiên cứu.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Người dùng cần tìm và tổng hợp thông tin theo chủ đề học thuật, thị trường, chính sách hoặc công nghệ",
+    "Cần xác định phạm vi câu hỏi nghiên cứu (Research Question Scoping) trước khi đi sâu thu thập tài liệu",
+    "Cần đối chiếu đa nguồn (Source Triangulation) để kiểm tra tính nhất quán giữa các báo cáo, bài báo khoa học hoặc số liệu thực nghiệm"
+  ]
+}
