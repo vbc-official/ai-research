@@ -1,7 +1,7 @@
 ---
 name: ai-research
 description: >-
-  Use when applying AI Research: >
+  Use when you need to research and synthesize information by topic | Kích hoạt khi cần tìm và tổng hợp thông tin theo chủ đề.
 ---
 
 # AI Research

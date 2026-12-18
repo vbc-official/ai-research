@@ -56,6 +56,14 @@ Copy `skills/ai-research/` into `~/.gemini/config/skills/`, `~/.claude/skills/`,
 - *"Cần xác định phạm vi câu hỏi nghiên cứu (Research Question Scoping) trước khi đi sâu thu thập tài liệu"*
 - *"Cần đối chiếu đa nguồn (Source Triangulation) để kiểm tra tính nhất quán giữa các báo cáo, bài báo khoa học hoặc số liệu thực nghiệm"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Research and synthesize information by topic
+- **Target Audience:** Researchers
+- **Operating Manual:** See [skills/ai-research/SKILL.md](./skills/ai-research/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-research to research and synthesize information by topic."*
+
 ---
 
 ## License / Giấy phép

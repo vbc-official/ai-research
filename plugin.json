@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-research",
   "homepage": "https://github.com/vbc-official",
-  "description": "Research and synthesize information by topic. Tìm và tổng hợp thông tin theo chủ đề. Target: Researchers / Người nghiên cứu.",
+  "description": "Research and synthesize information by topic | Tìm và tổng hợp thông tin theo chủ đề",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần tìm và tổng hợp thông tin theo chủ đề học thuật, thị trường, chính sách hoặc công nghệ",
