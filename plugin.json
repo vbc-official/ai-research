@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-research",
-  "homepage": "https://github.com/vbc-official/ai-research",
+  "homepage": "https://github.com/vbc-official",
   "description": "Research and synthesize information by topic. Tìm và tổng hợp thông tin theo chủ đề. Target: Researchers / Người nghiên cứu.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

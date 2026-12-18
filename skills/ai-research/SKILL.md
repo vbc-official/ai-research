@@ -1,20 +1,7 @@
 ---
 name: ai-research
-description: >
-  Tìm kiếm, đối chiếu và tổng hợp thông tin đa nguồn theo chủ đề nghiên cứu với ma trận tổng hợp, bảng bằng chứng, khoảng trống tri thức và trích dẫn chuẩn.
-  Use when scoping research questions, triangulating sources, grading evidence credibility, or synthesizing literature/market/topic reports in Vietnamese or English.
-metadata:
-  code: AI-14
-  title: "AI Research"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Người nghiên cứu"
-  score: 5
-  menu_categories:
-    - "Popular"
-    - "Data & Analytics"
-    - "Education"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Research: >
 ---
 
 # AI Research
